@@ -1,0 +1,4 @@
+Start Training...
+
+Train file = train_fold1
+Test file = test_fold1
